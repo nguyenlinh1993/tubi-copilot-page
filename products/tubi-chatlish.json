@@ -1,0 +1,68 @@
+{
+  "product": {
+    "id": "tubi-chatlish",
+    "name": "Tubi Chatlish",
+    "icon": "💬",
+    "tagline": "Turn your draft into natural English chat messages — one hotkey away",
+    "description": "Tubi Chatlish is a small always-on-top window for writing to international customers. Type your draft in Vietnamese, English or a mix, press Ctrl+R, and get grammatically correct, natural English at the level you choose — already copied to your clipboard, ready to paste into Teams, Slack or email.",
+    "features": [
+      {
+        "icon": "⌨️",
+        "title": "One-key Rewrite",
+        "description": "Press Ctrl+R and your mixed Vietnamese/English draft is replaced by natural English. The result is already in your clipboard — just paste."
+      },
+      {
+        "icon": "🎚️",
+        "title": "Level & Tone",
+        "description": "Choose the English level (A1, A2, B1, B2, C1) and the tone (Neutral, Friendly, Formal) so the message sounds like you, at the right difficulty."
+      },
+      {
+        "icon": "↶",
+        "title": "Back & Forward",
+        "description": "Not happy with the rewrite? Ctrl+Z goes back through up to 20 earlier drafts, and Ctrl+Y brings the next one back."
+      },
+      {
+        "icon": "🪟",
+        "title": "Always on Top, One Hotkey Away",
+        "description": "Stays above Teams, Slack, your IDE and browser. Press Ctrl+Alt+T from any app to bring it up with the cursor at the end of your text."
+      },
+      {
+        "icon": "🇻🇳",
+        "title": "Vietnamese Check",
+        "description": "Every rewrite comes with a Vietnamese back-translation, so you can confirm the meaning before you hit send."
+      },
+      {
+        "icon": "🔒",
+        "title": "Private & Tidy",
+        "description": "Your login is encrypted with Windows DPAPI. The app manages a single agent and conversation on PrivateGPT and cleans them up automatically."
+      }
+    ]
+  },
+  "links": {
+    "setupGuide": "https://fptsoftware362-my.sharepoint.com/:w:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/guide/huong-dan-cai-dat-tubi-chatlish.docx?d=w065858de83ae47dc98bfeca92acf463e&csf=1&web=1&e=skTXIz"
+  },
+  "releases": [
+    {
+      "version": "1.0.0",
+      "releaseDate": "2026-12-07",
+      "eofDate": "2027-03-01",
+      "status": "active",
+      "releaseNoteUrl": "https://fptsoftware362-my.sharepoint.com/:w:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/v1.0.0/release-note-v1.0.0.docx?d=wa96ea4e181ad4952bc07eadc3a5f7efc&csf=1&web=1&e=Y7503v",
+      "downloadUrl": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/v1.0.0/TubiChatlish-1.0.0-windows.zip?d=wf69c545a61484220b7c9b9675e8cce20&csf=1&web=1&e=vwFOHT",
+      "downloads": [
+        {
+          "label": "Windows (.exe)",
+          "icon": "🪟",
+          "url": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/v1.0.0/TubiChatlish-1.0.0-windows.zip?d=wf69c545a61484220b7c9b9675e8cce20&csf=1&web=1&e=vwFOHT"
+        },
+        {
+          "label": "JAR — Windows / macOS / Linux (cần Java 25.0.5.1 trở lên)",
+          "icon": "☕",
+          "url": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/v1.0.0/TubiChatlish-1.0.0-jar.zip?d=w7946d704ec6b4670b8e51b6598e819d8&csf=1&web=1&e=gpKmJg"
+        }
+      ],
+      "highlights": "Bản phát hành đầu tiên — Ứng dụng luôn nổi giúp soạn tin nhắn tiếng Anh cho khách: gõ nháp tiếng Việt/Anh, bấm Ctrl+R để viết lại đúng ngữ pháp, tự nhiên theo level A1–C1 và tone, kết quả đã được copy sẵn vào clipboard. Có Back/Forward giữa các bản nháp, phím tắt toàn cục Ctrl+Alt+T, ô kiểm tra dịch ngược tiếng Việt, đăng nhập mã hóa DPAPI và tự dọn agent/conversation trên PrivateGPT. Chỉ chạy trên Windows."
+    }
+  ],
+  "_todo": "After uploading the files to SharePoint, fill in links.setupGuide, and releases[0].releaseNoteUrl, downloadUrl and downloads (same format as tubi-copilot config.json). Empty values are hidden or shown as 'Coming soon' on the page."
+}

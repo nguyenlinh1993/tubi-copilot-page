@@ -1,5 +1,10 @@
 {
+  "products": [
+    "products/tubi-chatlish.json"
+  ],
   "product": {
+    "id": "tubi-copilot",
+    "icon": "🤖",
     "name": "Tubi Copilot",
     "tagline": "AI-powered desktop assistant for every role — Dev, QA, BA, PM, HR and more",
     "description": "Tubi Copilot is a standalone desktop application that brings AI-powered assistance to every role in your team. Whether you're writing code, creating test cases, drafting requirements, managing projects, or handling HR tasks — Tubi Copilot adapts to your workflow.",
@@ -37,10 +42,31 @@
     ]
   },
   "links": {
-    "setupGuide": "https://fptsoftware362-my.sharepoint.com/:w:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/huong-dan-cai-dat-tubi-copilot.docx?d=w6d3cf932d0b84d0e803201f42996f2a9&csf=1&web=1&e=faygBb",
+    "setupGuide": "https://fptsoftware362-my.sharepoint.com/:w:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/huong-dan-cai-dat-tubi-copilot.docx?d=w61ec6c62a333492aa6fa092982227d25&csf=1&web=1&e=PaRU5h",
     "contact": "https://fptsoftware362-my.sharepoint.com/:w:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/contact.docx?d=w25477794ad1b4f49a0c3e4d34ce3c76e&csf=1&web=1&e=TvgKbJ"
   },
   "releases": [
+    {
+      "version": "4.2.3",
+      "releaseDate": "2026-12-07",
+      "eofDate": "2027-03-01",
+      "status": "active",
+      "releaseNoteUrl": "https://fptsoftware362-my.sharepoint.com/:w:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/Release/v4.2.3/release-note-v4.2.3.docx?d=wfda3d1a0cb2543028e358d2d2870e4e4&csf=1&web=1&e=iimzlr",
+      "downloadUrl": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/Release/v4.2.3/TubiCopilot-4.2.3-windows.zip?d=w7883e247dde04eba85348fc3da87279f&csf=1&web=1&e=NDyopd",
+      "downloads": [
+        {
+          "label": "Windows (.exe)",
+          "icon": "🪟",
+          "url": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/Release/v4.2.3/TubiCopilot-4.2.3-windows.zip?d=w7883e247dde04eba85348fc3da87279f&csf=1&web=1&e=NDyopd"
+        },
+        {
+          "label": "JAR — Windows / macOS / Linux (cần Java 25.0.5.1 trở lên)",
+          "icon": "☕",
+          "url": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/Release/v4.2.3/TubiCopilot-4.2.3-jar.zip?d=w7ecc53986a8b41bbbcb330acdc762199&csf=1&web=1&e=eJwzca"
+        }
+      ],
+      "highlights": "Nâng cấp nền tảng lên Java 25: bản Standalone giờ đóng gói kèm JRE JDK 25.0.5.1 (người dùng không cần cài gì), nhằm tránh lỗ hổng Java4Shell ở các bản JDK cũ. Bản JAR (không kèm JRE) cần máy đã cài Java 25.0.5.1 trở lên; Java 17 hoặc 21 không chạy được bản này. Sửa lỗi nhãn số token ở thanh chọn model hiện dấu phẩy (12,3K) trên máy đặt tiếng Việt, giờ luôn hiện 12.3K. Giao diện, đăng nhập, lịch sử, Skills và MCP giữ nguyên như v4.2.2."
+    },
     {
       "version": "4.2.2",
       "releaseDate": "2026-11-14",

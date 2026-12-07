@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tubi Copilot — AI Desktop Assistant</title>
-  <meta name="description" content="Tubi Copilot — a standalone AI-powered desktop assistant for Dev, QA, BA, PM, HR and more. Boost productivity across every role." />
+  <title>Tubi — AI Desktop Tools</title>
+  <meta name="description" content="Tubi — a family of AI-powered desktop apps built on PrivateGPT: Tubi Copilot for every role in your team, Tubi Chatlish for natural English chat with customers." />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,11 +22,12 @@
 <nav>
   <div class="nav-inner">
     <a href="#hero" class="nav-logo">
-      <span class="logo-icon">🤖</span>
-      <span data-product-name>Tubi Copilot</span>
+      <span class="logo-icon">✨</span>
+      <span>Tubi</span>
     </a>
 
     <ul class="nav-links">
+      <li><a href="#products">Products</a></li>
       <li><a href="#features">Features</a></li>
       <li><a href="#download">Download</a></li>
       <li><a href="#setup">Setup</a></li>
@@ -44,80 +45,66 @@
   <div class="container">
 
     <div class="hero-badge">
-      ✨ Desktop Application
+      ✨ Desktop Applications
     </div>
 
     <h1>
-      Work smarter with<br />
-      <span class="gradient-text" data-product-name>Tubi Copilot</span>
+      AI tools for your<br />
+      <span class="gradient-text">daily work</span>
     </h1>
 
-    <p class="tagline" data-product-tagline>
-      AI-powered desktop assistant for every role — Dev, QA, BA, PM, HR and more
+    <p class="tagline">
+      A family of desktop apps built on PrivateGPT. Pick the one that fits your task —
+      and more are on the way.
     </p>
 
     <div class="hero-actions">
-      <a href="#download" class="btn btn-primary">
-        ⬇ Download App
+      <a href="#products" class="btn btn-primary">
+        🧰 Explore Products
       </a>
-      <a href="#setup" data-link="setup" class="btn btn-secondary" target="_blank" rel="noopener">
-        📖 Setup Guide
+      <a href="#download" class="btn btn-secondary">
+        ⬇ Download
       </a>
     </div>
 
-    <!-- App mockup -->
-    <div class="ide-preview">
-      <div class="ide-titlebar">
-        <span class="ide-dot red"></span>
-        <span class="ide-dot yellow"></span>
-        <span class="ide-dot green"></span>
-        <span class="ide-title">Tubi Copilot</span>
-      </div>
-      <div class="ide-body">
+  </div>
+</section>
 
-        <!-- left: role selector pane -->
-        <div class="ide-code"><span class="cm">// Select your role</span>
-
-<span class="fn">👨‍💻</span> <span class="tp">Developer</span>
-   <span class="cm">Code generation, review, debug</span>
-
-<span class="fn">🧪</span> <span class="tp">QA Engineer</span>
-   <span class="cm">Test cases, automation scripts</span>
-
-<span class="fn">📋</span> <span class="tp">Business Analyst</span>
-   <span class="cm">Requirements, user stories</span>
-
-<span class="fn">📊</span> <span class="tp">Project Manager</span>
-   <span class="cm">Planning, reports, tracking</span>
-
-<span class="fn">👥</span> <span class="tp">HR</span>
-   <span class="cm">Documents, policies, emails</span></div>
-
-        <!-- right: chat pane -->
-        <div class="ide-chat">
-          <div class="chat-bubble user">
-            Write test cases for the login feature with email and password validation.
-          </div>
-
-          <div class="chat-bubble ai">
-            <div class="ai-label">Tubi Copilot — QA Mode</div>
-            Here are the test cases:
-            <br /><br />
-            <span style="color:var(--violet-light);font-family:monospace;font-size:0.78rem">
-              TC01: Valid login ✅<br />
-              TC02: Empty email → error ❌<br />
-              TC03: Invalid format → error ❌<br />
-              TC04: Wrong password → error ❌<br />
-              TC05: SQL injection → blocked 🛡
-            </span>
-            <span class="cursor"></span>
-          </div>
-        </div>
-
-      </div>
+<!-- ════════════════════════════════════════════
+     PRODUCTS (cards built by app.js)
+     ════════════════════════════════════════════ -->
+<section id="products">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-label">Products</span>
+      <h2>Choose your <span class="gradient-text">Tubi</span></h2>
+      <p>Every app signs in with your FPT Consulting Microsoft account and runs on the company's PrivateGPT.</p>
     </div>
-    <!-- /app-preview -->
 
+    <div class="products-grid" id="products-grid">
+      <!-- Populated by app.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     SELECTED PRODUCT: switcher + preview
+     ════════════════════════════════════════════ -->
+<section id="product">
+  <div class="container">
+    <div class="product-tabs" id="product-tabs" role="tablist" aria-label="Product">
+      <!-- Populated by app.js -->
+    </div>
+
+    <div class="product-intro fade-in">
+      <h2><span data-product-icon></span> <span class="gradient-text" data-product-name>Tubi Copilot</span></h2>
+      <p class="tagline" data-product-tagline></p>
+      <p class="product-desc" data-product-desc></p>
+    </div>
+
+    <div id="product-preview">
+      <!-- A <template id="preview-PRODUCT_ID"> is cloned here by app.js -->
+    </div>
   </div>
 </section>
 
@@ -128,8 +115,8 @@
   <div class="container">
     <div class="section-header fade-in">
       <span class="section-label">What it does</span>
-      <h2>Everything you need,<br /><span class="gradient-text">in one desktop app</span></h2>
-      <p>Tubi Copilot brings AI-powered assistance to every role in your team — from coding to testing, planning to hiring.</p>
+      <h2>Everything <span class="gradient-text" data-product-name>Tubi Copilot</span> brings</h2>
+      <p data-product-tagline></p>
     </div>
 
     <div class="features-grid" id="features-grid">
@@ -145,7 +132,7 @@
   <div class="container">
     <div class="section-header fade-in">
       <span class="section-label">Releases</span>
-      <h2>Download <span class="gradient-text">Tubi Copilot</span></h2>
+      <h2>Download <span class="gradient-text" data-product-name>Tubi Copilot</span></h2>
       <p>Pick the version that fits your environment. Older versions reach End-of-Life and no longer receive updates.</p>
     </div>
 
@@ -189,9 +176,10 @@
       <div class="setup-cta-text">
         <h2>Ready to get started?</h2>
         <p>
-          Follow our step-by-step guide to install Tubi Copilot on your machine,
-          configure authentication, and set up your workspace — all in under 5 minutes.
+          Follow our step-by-step guide to install <span data-product-name>Tubi Copilot</span> on your machine,
+          sign in, and start using it in minutes.
         </p>
+        <p class="setup-soon" id="setup-soon" hidden>The setup guide for this product is coming soon.</p>
       </div>
       <div class="setup-cta-actions">
         <a href="#" data-link="setup" class="btn btn-primary" target="_blank" rel="noopener">
@@ -220,7 +208,7 @@
       <div class="contact-icon">✉️</div>
       <h3>Contact the Team</h3>
       <p>
-        For bug reports, feature requests, or general questions about Tubi Copilot,
+        For bug reports, feature requests, or general questions about the Tubi apps,
         please visit the internal contact document below.<br />
         <em style="font-size:0.8rem;color:var(--text-muted)">(Access restricted to team members only.)</em>
       </p>
@@ -236,15 +224,116 @@
      ════════════════════════════════════════════ -->
 <footer>
   <div class="footer-inner">
-    <span>© <span id="year"></span> <span data-product-name>Tubi Copilot</span>. Internal use only.</span>
-    <span>
-      <a href="#features">Features</a> ·
-      <a href="#download">Download</a> ·
-      <a href="#setup" data-link="setup" target="_blank" rel="noopener">Setup</a> ·
+    <span>© <span id="year"></span> Tubi. Internal use only.</span>
+    <span class="footer-links">
+      <a href="#products">Products</a>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="#setup" data-link="setup" target="_blank" rel="noopener">Setup</a>
       <a href="#contact" data-link="contact" target="_blank" rel="noopener">Contact</a>
     </span>
   </div>
 </footer>
+
+<!-- ════════════════════════════════════════════
+     PER-PRODUCT PREVIEW MOCKUPS
+     One <template id="preview-<product id>"> per product; products without one show no preview.
+     ════════════════════════════════════════════ -->
+<template id="preview-tubi-copilot">
+  <div class="ide-preview">
+    <div class="ide-titlebar">
+      <span class="ide-dot red"></span>
+      <span class="ide-dot yellow"></span>
+      <span class="ide-dot green"></span>
+      <span class="ide-title">Tubi Copilot</span>
+    </div>
+    <div class="ide-body">
+
+      <!-- left: role selector pane -->
+      <div class="ide-code"><span class="cm">// Select your role</span>
+
+<span class="fn">👨‍💻</span> <span class="tp">Developer</span>
+   <span class="cm">Code generation, review, debug</span>
+
+<span class="fn">🧪</span> <span class="tp">QA Engineer</span>
+   <span class="cm">Test cases, automation scripts</span>
+
+<span class="fn">📋</span> <span class="tp">Business Analyst</span>
+   <span class="cm">Requirements, user stories</span>
+
+<span class="fn">📊</span> <span class="tp">Project Manager</span>
+   <span class="cm">Planning, reports, tracking</span>
+
+<span class="fn">👥</span> <span class="tp">HR</span>
+   <span class="cm">Documents, policies, emails</span></div>
+
+      <!-- right: chat pane -->
+      <div class="ide-chat">
+        <div class="chat-bubble user">
+          Write test cases for the login feature with email and password validation.
+        </div>
+
+        <div class="chat-bubble ai">
+          <div class="ai-label">Tubi Copilot — QA Mode</div>
+          Here are the test cases:
+          <br /><br />
+          <span style="color:var(--violet-light);font-family:monospace;font-size:0.78rem">
+            TC01: Valid login ✅<br />
+            TC02: Empty email → error ❌<br />
+            TC03: Invalid format → error ❌<br />
+            TC04: Wrong password → error ❌<br />
+            TC05: SQL injection → blocked 🛡
+          </span>
+          <span class="cursor"></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</template>
+
+<template id="preview-tubi-chatlish">
+  <div class="ide-preview chatlish-preview">
+    <div class="ide-titlebar">
+      <span class="ide-dot red"></span>
+      <span class="ide-dot yellow"></span>
+      <span class="ide-dot green"></span>
+      <span class="ide-title">Tubi Chatlish — always on top</span>
+    </div>
+    <div class="ide-body">
+
+      <!-- left: the draft -->
+      <div class="ide-chat">
+        <div class="cl-toolbar">
+          <span class="cl-chip">B1</span>
+          <span class="cl-chip">Friendly</span>
+          <span class="cl-spacer"></span>
+          <span class="cl-btn">↶</span>
+          <span class="cl-btn">↷</span>
+          <span class="cl-btn cl-primary">Rewrite · Ctrl+R</span>
+        </div>
+        <div class="cl-draft">
+          <span class="cm">Your draft</span><br />
+          Hi anh, em đã gửi file rồi nhé, anh check giúp em khi nào rảnh <span class="cursor"></span>
+        </div>
+      </div>
+
+      <!-- right: the result -->
+      <div class="ide-chat">
+        <div class="chat-bubble ai">
+          <div class="ai-label">English · copied to clipboard ✓</div>
+          Hi, I've sent you the file. Could you take a look when you have a moment?
+        </div>
+        <div class="chat-bubble ai cl-vi">
+          <div class="ai-label">Vietnamese check</div>
+          Chào anh, em đã gửi file cho anh. Anh xem giúp em khi anh có chút thời gian nhé?
+        </div>
+        <div class="cl-hint">Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd> from Teams, Slack or any app to bring it up.</div>
+      </div>
+
+    </div>
+  </div>
+</template>
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
@@ -253,4 +342,3 @@
 
 </body>
 </html>
-
