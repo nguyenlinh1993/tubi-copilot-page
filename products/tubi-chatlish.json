@@ -48,17 +48,17 @@
       "eofDate": "2027-03-01",
       "status": "active",
       "releaseNoteUrl": "https://fptsoftware362-my.sharepoint.com/:w:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/v1.0.0/release-note-v1.0.0.docx?d=w30249ba23ecf413e9cc7d57aac1b42eb&csf=1&web=1&e=4OCHUf",
-      "downloadUrl": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/v1.0.0/TubiChatlish-1.0.0-windows.zip?d=wfd6e4431b6f647a7a4e9846633e0e818&csf=1&web=1&e=Y3Ppng",
+      "downloadUrl": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/v1.0.0/TubiChatlish-1.0.0-windows.zip?d=wc7d7fdd9ba9145f59fa3909f1434e15c&csf=1&web=1&e=HEr1tO",
       "downloads": [
         {
           "label": "Windows (.exe)",
           "icon": "🪟",
-          "url": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/v1.0.0/TubiChatlish-1.0.0-windows.zip?d=wfd6e4431b6f647a7a4e9846633e0e818&csf=1&web=1&e=Y3Ppng"
+          "url": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/v1.0.0/TubiChatlish-1.0.0-windows.zip?d=wc7d7fdd9ba9145f59fa3909f1434e15c&csf=1&web=1&e=HEr1tO"
         },
         {
           "label": "JAR — Windows / macOS / Linux (cần Java 25.0.5.1 trở lên)",
           "icon": "☕",
-          "url": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/v1.0.0/TubiChatlish-1.0.0-jar.zip?d=w6b2580eb1f3a42c2ae1e84255ddfcb26&csf=1&web=1&e=jFoz5v"
+          "url": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/tubi-chatlish/v1.0.0/TubiChatlish-1.0.0-jar.zip?d=wb9814f736860490ea68c301952a35b74&csf=1&web=1&e=z8D0nJ"
         }
       ],
       "highlights": "Bản phát hành đầu tiên — Ứng dụng luôn nổi giúp soạn tin nhắn tiếng Anh cho khách: gõ nháp tiếng Việt/Anh, bấm Ctrl+R để viết lại đúng ngữ pháp, tự nhiên theo level A1–C1 và tone, kết quả đã được copy sẵn vào clipboard. Có Back/Forward giữa các bản nháp, phím tắt toàn cục Ctrl+Alt+T, ô kiểm tra dịch ngược tiếng Việt, đăng nhập mã hóa DPAPI và tự dọn agent/conversation trên PrivateGPT. Chỉ chạy trên Windows."
