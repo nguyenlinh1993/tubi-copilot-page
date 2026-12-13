@@ -42,15 +42,36 @@
     ]
   },
   "links": {
-    "setupGuide": "https://fptsoftware362-my.sharepoint.com/:w:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/huong-dan-cai-dat-tubi-copilot.docx?d=w61ec6c62a333492aa6fa092982227d25&csf=1&web=1&e=PaRU5h",
+    "setupGuide": "https://fptsoftware362-my.sharepoint.com/:w:/g/personal/linhnt310_fpt_com/cQqw_3YFd2zqSbpX75pgVg2pEgUDMGjwkhC-1yFrHH4jaWwF3Q",
     "contact": "https://fptsoftware362-my.sharepoint.com/:w:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/contact.docx?d=w25477794ad1b4f49a0c3e4d34ce3c76e&csf=1&web=1&e=TvgKbJ"
   },
   "releases": [
     {
+      "version": "4.2.4",
+      "releaseDate": "2026-12-13",
+      "eofDate": "2027-03-01",
+      "status": "active",
+      "releaseNoteUrl": "https://fptsoftware362-my.sharepoint.com/:w:/g/personal/linhnt310_fpt_com/cQrj6HHkcZK1S4VI43cS1HIbEgUDcSkW77D4m_bESr9ZzgCPKQ",
+      "downloadUrl": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Flinhnt310%5Ffpt%5Fcom%2FDocuments%2Fproject%2Ftubi%2Dcopilot%2FRelease%2Fv4%2E2%2E4%2FTubiCopilot%2D4%2E2%2E4%2Dwindows%2Ezip&parent=%2Fpersonal%2Flinhnt310%5Ffpt%5Fcom%2FDocuments%2Fproject%2Ftubi%2Dcopilot%2FRelease%2Fv4%2E2%2E4&share=cQpiSutvVUpAQKvAifRBkyRIEgUDQSscRoFqydNUjuGduiQAjw",
+      "downloads": [
+        {
+          "label": "Windows (.exe)",
+          "icon": "🪟",
+          "url": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Flinhnt310%5Ffpt%5Fcom%2FDocuments%2Fproject%2Ftubi%2Dcopilot%2FRelease%2Fv4%2E2%2E4%2FTubiCopilot%2D4%2E2%2E4%2Dwindows%2Ezip&parent=%2Fpersonal%2Flinhnt310%5Ffpt%5Fcom%2FDocuments%2Fproject%2Ftubi%2Dcopilot%2FRelease%2Fv4%2E2%2E4&share=cQpiSutvVUpAQKvAifRBkyRIEgUDQSscRoFqydNUjuGduiQAjw"
+        },
+        {
+          "label": "JAR — Windows / macOS / Linux (cần Java 25.0.5.1 trở lên)",
+          "icon": "☕",
+          "url": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Flinhnt310%5Ffpt%5Fcom%2FDocuments%2Fproject%2Ftubi%2Dcopilot%2FRelease%2Fv4%2E2%2E4%2FTubiCopilot%2D4%2E2%2E4%2Djar%2Ezip&parent=%2Fpersonal%2Flinhnt310%5Ffpt%5Fcom%2FDocuments%2Fproject%2Ftubi%2Dcopilot%2FRelease%2Fv4%2E2%2E4&share=cQoHYx%5FEYr3fQZdauE16IP%2D6EgUDhzfGTwmb9S9R9YJUGec9Vw"
+        }
+      ],
+      "highlights": "Thay đổi cách đăng nhập: màn hình đăng nhập giờ có hai lựa chọn là Login with Microsoft và Login via Tubi Local Auth. Bản Standalone chỉ phát hành cho Windows; macOS và Linux dùng bản JAR."
+    },
+    {
       "version": "4.2.3",
       "releaseDate": "2026-12-07",
       "eofDate": "2027-03-01",
-      "status": "active",
+      "status": "eol",
       "releaseNoteUrl": "https://fptsoftware362-my.sharepoint.com/:w:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/Release/v4.2.3/release-note-v4.2.3.docx?d=wfda3d1a0cb2543028e358d2d2870e4e4&csf=1&web=1&e=iimzlr",
       "downloadUrl": "https://fptsoftware362-my.sharepoint.com/:u:/r/personal/linhnt310_fpt_com/Documents/project/tubi-copilot/Release/v4.2.3/TubiCopilot-4.2.3-windows.zip?d=w7883e247dde04eba85348fc3da87279f&csf=1&web=1&e=NDyopd",
       "downloads": [
